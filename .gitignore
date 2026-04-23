@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model files (too large for git)
+models/*.dat
+
+# Generated files
+ml/model.pkl
+logs/
+screenshots/
+*.png
+
+# OS
+Thumbs.db
+.DS_Store
